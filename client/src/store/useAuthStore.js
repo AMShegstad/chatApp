@@ -2,6 +2,8 @@ import { create } from "zustand";
 import { axiosInstance } from "../lib/axios.js";
 import toast from 'react-hot-toast';
 
+// UseAuthStore -> works like a class of authorization methods for the client to use
+
 export const useAuthStore = create((set) => ({
     authUser:null,
     isSigningUp: false,
